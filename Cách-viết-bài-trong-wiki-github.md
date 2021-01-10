@@ -8,8 +8,6 @@ Welcome to the wiki-js wiki!
 | git diff | Show file differences that haven't been staged |
 
 ```
-
-
 const demo = new Promise(function (resolve, reject) {
 
     setTimeout(function (){
