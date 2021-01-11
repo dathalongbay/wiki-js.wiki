@@ -1,0 +1,1 @@
+[https://topdev.vn/blog/message-queue-la-gi/](https://topdev.vn/blog/message-queue-la-gi/)
